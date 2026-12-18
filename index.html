@@ -3,50 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estados e Municípios do Brasil · API IBGE</title>
+    <title>Estados Brasileiros - API IBGE</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="topo">
-        <h1>Estados e Municípios do Brasil</h1>
-        <p>Dados em tempo real da <a href="https://servicodados.ibge.gov.br/api/docs/localidades" target="_blank" rel="noopener">API de Localidades do IBGE</a>.</p>
-    </header>
+    <h1>Estados Brasileiros</h1>
+    <p>Lista carregada da API de Localidades do IBGE.</p>
 
-    <main class="conteudo">
-        <!-- Estados -->
-        <section class="painel">
-            <div class="painel-cabecalho">
-                <h2>Estados <span id="total-estados" class="selo"></span></h2>
-            </div>
-
-            <div class="filtros">
-                <input type="search" id="busca-estado" placeholder="Buscar estado ou sigla" aria-label="Buscar estado">
-                <select id="filtro-regiao" aria-label="Filtrar por região">
-                    <option value="">Todas as regiões</option>
-                </select>
-            </div>
-
-            <p id="status-estados" class="status">Carregando estados...</p>
-            <ul id="lista-estados" class="grade-estados"></ul>
-        </section>
-
-        <!-- Municípios do estado escolhido -->
-        <section class="painel">
-            <div class="painel-cabecalho">
-                <h2 id="titulo-municipios">Municípios</h2>
-                <span id="total-municipios" class="selo" hidden></span>
-            </div>
-
-            <div class="filtros">
-                <input type="search" id="busca-municipio" placeholder="Buscar município" aria-label="Buscar município" disabled>
-            </div>
-
-            <p id="status-municipios" class="status">Escolha um estado para ver os municípios.</p>
-            <ul id="lista-municipios" class="lista-municipios"></ul>
-        </section>
-    </main>
-
-    <footer class="rodape">JavaScript puro · Fetch API · Web Services</footer>
+    <ul id="lista-estados"></ul>
 
     <script src="script.js"></script>
 </body>
