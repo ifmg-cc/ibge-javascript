@@ -8,11 +8,16 @@
 </head>
 <body>
     <h1>Estados Brasileiros</h1>
-    <p>Lista carregada da API de Localidades do IBGE.</p>
+    <p>Lista carregada da API de Localidades do IBGE. Clique em um estado para ver os municípios.</p>
 
     <input type="text" id="busca" placeholder="Buscar estado...">
-
     <ul id="lista-estados"></ul>
+
+    <div id="area-municipios" hidden>
+        <h2 id="titulo-municipios"></h2>
+        <input type="text" id="busca-municipio" placeholder="Buscar município...">
+        <ul id="lista-municipios"></ul>
+    </div>
 
     <script src="script.js"></script>
 </body>
